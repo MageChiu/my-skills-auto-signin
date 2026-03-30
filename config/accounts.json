@@ -1,0 +1,10 @@
+{
+  "bilibili": {
+    "username": "test_user",
+    "password": "test_password_123",
+    "email": "test@example.com",
+    "last_signin": null,
+    "last_success": null,
+    "notes": "测试账号"
+  }
+}

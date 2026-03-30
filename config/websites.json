@@ -1,0 +1,133 @@
+{
+  "bilibili": {
+    "name": "哔哩哔哩",
+    "enabled": true,
+    "description": "B站每日签到，获取硬币奖励",
+    "signin_url": "https://www.bilibili.com/account/signin",
+    "home_url": "https://www.bilibili.com",
+    "schedule": "0 9 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 1,
+    "requires_browser": true,
+    "browser_config": {
+      "headless": true,
+      "viewport": { "width": 1920, "height": 1080 },
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "features": {
+      "auto_login": true,
+      "save_session": true,
+      "captcha_handling": "auto",
+      "notify_on_success": true,
+      "notify_on_failure": true
+    }
+  },
+  "youtube": {
+    "name": "YouTube",
+    "enabled": true,
+    "description": "YouTube Premium 签到",
+    "signin_url": "https://www.youtube.com",
+    "home_url": "https://www.youtube.com",
+    "schedule": "0 10 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 2,
+    "requires_browser": true,
+    "browser_config": {
+      "headless": true,
+      "viewport": { "width": 1920, "height": 1080 }
+    },
+    "features": {
+      "auto_login": true,
+      "save_session": true,
+      "notify_on_success": true
+    }
+  },
+  "netflix": {
+    "name": "Netflix",
+    "enabled": true,
+    "description": "Netflix 会员签到",
+    "signin_url": "https://www.netflix.com",
+    "home_url": "https://www.netflix.com",
+    "schedule": "0 11 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 3,
+    "requires_browser": true,
+    "browser_config": {
+      "headless": true,
+      "viewport": { "width": 1920, "height": 1080 }
+    },
+    "features": {
+      "auto_login": true,
+      "save_session": true,
+      "notify_on_success": true
+    }
+  },
+  "iqiyi": {
+    "name": "爱奇艺",
+    "enabled": false,
+    "description": "爱奇艺会员签到",
+    "signin_url": "https://www.iqiyi.com",
+    "home_url": "https://www.iqiyi.com",
+    "schedule": "0 12 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 4,
+    "requires_browser": true,
+    "notes": "待实现"
+  },
+  "youku": {
+    "name": "优酷",
+    "enabled": false,
+    "description": "优酷会员签到",
+    "signin_url": "https://www.youku.com",
+    "home_url": "https://www.youku.com",
+    "schedule": "0 13 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 5,
+    "requires_browser": true,
+    "notes": "待实现"
+  },
+  "tencent_video": {
+    "name": "腾讯视频",
+    "enabled": false,
+    "description": "腾讯视频会员签到",
+    "signin_url": "https://v.qq.com",
+    "home_url": "https://v.qq.com",
+    "schedule": "0 14 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 6,
+    "requires_browser": true,
+    "notes": "待实现"
+  },
+  "manga": {
+    "name": "漫画网站",
+    "enabled": false,
+    "description": "漫画平台签到",
+    "signin_url": "",
+    "home_url": "",
+    "schedule": "0 15 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 7,
+    "requires_browser": true,
+    "notes": "待指定具体网站"
+  },
+  "forum": {
+    "name": "技术论坛",
+    "enabled": false,
+    "description": "技术论坛每日签到",
+    "signin_url": "",
+    "home_url": "",
+    "schedule": "0 16 * * *",
+    "timeout": 30000,
+    "retry_count": 3,
+    "priority": 8,
+    "requires_browser": true,
+    "notes": "待指定具体论坛"
+  }
+}

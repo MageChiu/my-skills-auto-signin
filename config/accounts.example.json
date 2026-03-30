@@ -1,0 +1,63 @@
+{
+  "bilibili": {
+    "username": "your_bilibili_username",
+    "password": "your_bilibili_password",
+    "email": "your_email@example.com",
+    "phone": "13800138000",
+    "cookies": {},
+    "token": "",
+    "last_signin": "2026-03-30T07:18:00.000Z",
+    "last_success": true,
+    "notes": "B站账号信息"
+  },
+  "youtube": {
+    "username": "your_youtube_username",
+    "password": "your_youtube_password",
+    "email": "your_email@gmail.com",
+    "cookies": {},
+    "token": "",
+    "last_signin": "2026-03-30T08:18:00.000Z",
+    "last_success": true,
+    "notes": "YouTube账号信息"
+  },
+  "netflix": {
+    "username": "your_netflix_username",
+    "password": "your_netflix_password",
+    "email": "your_email@example.com",
+    "cookies": {},
+    "token": "",
+    "last_signin": "2026-03-30T09:18:00.000Z",
+    "last_success": true,
+    "notes": "Netflix账号信息"
+  },
+  "iqiyi": {
+    "username": "your_iqiyi_username",
+    "password": "your_iqiyi_password",
+    "phone": "13800138000",
+    "cookies": {},
+    "token": "",
+    "last_signin": null,
+    "last_success": null,
+    "notes": "爱奇艺账号信息（待启用）"
+  },
+  "youku": {
+    "username": "your_youku_username",
+    "password": "your_youku_password",
+    "phone": "13800138000",
+    "cookies": {},
+    "token": "",
+    "last_signin": null,
+    "last_success": null,
+    "notes": "优酷账号信息（待启用）"
+  },
+  "tencent_video": {
+    "username": "your_tencent_username",
+    "password": "your_tencent_password",
+    "phone": "13800138000",
+    "cookies": {},
+    "token": "",
+    "last_signin": null,
+    "last_success": null,
+    "notes": "腾讯视频账号信息（待启用）"
+  }
+}

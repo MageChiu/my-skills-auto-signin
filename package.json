@@ -1,0 +1,36 @@
+{
+  "name": "auto-signin",
+  "version": "1.0.0",
+  "description": "Auto Signin Skill for OpenClaw - Multi-website automatic signin system",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js --help",
+    "start": "node index.js",
+    "setup": "node index.js --setup"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "signin",
+    "automation",
+    "bilibili",
+    "youtube",
+    "netflix"
+  ],
+  "author": "OpenClaw Auto Signin System",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openclaw/skills/issues"
+  },
+  "homepage": "https://docs.openclaw.ai/skills/auto-signin"
+}
